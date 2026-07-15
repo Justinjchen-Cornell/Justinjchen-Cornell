@@ -1,8 +1,4 @@
 ﻿# My GitHub Profile
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Justinjchen-Cornell/Deep-Risk-OPP/main/logo.svg" alt="Deep-Risk-OPP" width="500">
-</p>
-
 ### Hi, I'm Justin Chen 👋
 
 Real estate fund manager turned macro risk researcher. 16+ years in private equity and structured finance, $5.5B+ cumulative fund management. Now building open-source tools for systemic risk detection.
