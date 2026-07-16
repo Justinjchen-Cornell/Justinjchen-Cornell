@@ -24,7 +24,6 @@ Real estate fund manager turned macro risk researcher. 16+ years in private equi
 
 - **16 years** in real estate PE and structured finance
 - **55+ billion RMB** in fund establishment, **200+ billion AUM**
-- **KPMG** → **Tongsen Group** → **中铁资管** (Shenzhen / Chengdu)
 - Distressed asset restructuring · carbon finance · securities private fund management
 - **基金从业资格** · Hong Kong Quality Migrant (approved)
 
