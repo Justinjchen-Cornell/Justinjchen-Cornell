@@ -38,7 +38,7 @@ Real estate fund manager turned macro risk researcher. 16+ years in private equi
 ### 📫 Connect
 
 - **GitHub**: [Justinjchen-Cornell](https://github.com/Justinjchen-Cornell)
-- **LinkedIn**: [Justin Chen](https://linkedin.com/in/justin-chen-cornell)
+- **LinkedIn**: [Justin Chen](https://www.linkedin.com/in/justin-chen-b28b5838/)
 - **Email**: 20790628@qq.com
 
 ---
